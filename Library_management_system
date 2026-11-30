@@ -2,7 +2,7 @@ print("*******************")
 print("WELCOME TO LIBRARY")
 print("*******************")
 
-# ---------- ADMIN OPTIONS ----------
+# ---------- ADMIN OPTIONS -----------
 def admin_option():
     print("""
 Admin Menu:
